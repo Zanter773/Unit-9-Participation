@@ -30,7 +30,25 @@ class Car:
     def increment_odameter(self,miles):
         """Add the given amount to the odameter"""
         self.odameter_reading += miles
-        
+
+    def fill_gas_tank(self):
+        """Represents filling the gas tank."""
+        print(f'Filling the gas tank on my {self.get_descriptive_name()}')
+
+class electricCar(Car):
+    """Reresent aspect of a car, specific to electric vehicles"""
+
+    def __init__(self, make, model, year):
+        super().__init__(make, model, year)
+
+    def describe_battery(self):
+        """Print a statement describing the battery size"""
+        print(f'This car has a {self.battery_Size}-KWH battery.')
+    
+    def fill_gas_tank(self):
+        """Electric cars don't have gas tanks"""
+        print("This car doesn't have a gas tank.")
+
 my_new_car = Car('subaru', 'impreza Wrx hatchback', '2002')
 print(my_new_car.get_descriptive_name())
 my_new_car.read_odameter()
