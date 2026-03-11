@@ -20,7 +20,18 @@ class Restaurant:
     def increment_number_served(self, customers):
         self.number_served += customers
 
+class IceCreamStand(Restaurant):
+
+    def __init__(self, restaurant_name, cuisine_type):
+        super().__init__(restaurant_name, cuisine_type)
+        self.iceCreamFlavors = ["Vanilla","Chocolate","Strawberry","Mint","Cookies and Cream"]
+
+    def flavors(self, *args):
+        print(f"At {self.restaurant_name}, we have this selection for our flavors: \n{self.iceCreamFlavors}")
+
+
 olive_Garden = Restaurant("Olive Garden", "Italian")
+dairy_Queen = IceCreamStand("Dairy Queen", "Ice Cream")
 
 print(olive_Garden.cuisine_type)
 print(olive_Garden.restaurant_name)
@@ -36,3 +47,7 @@ olive_Garden.set_number_served(3)
 olive_Garden.increment_number_served(300)
 
 print(olive_Garden.number_served)
+
+print(dairy_Queen.flavors())
+
+"""Not sure why the None appears"""
