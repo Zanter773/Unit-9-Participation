@@ -30,24 +30,24 @@ class IceCreamStand(Restaurant):
         print(f"At {self.restaurant_name}, we have this selection for our flavors: \n{self.iceCreamFlavors}")
 
 
-olive_Garden = Restaurant("Olive Garden", "Italian")
-dairy_Queen = IceCreamStand("Dairy Queen", "Ice Cream")
+# olive_Garden = Restaurant("Olive Garden", "Italian")
+# dairy_Queen = IceCreamStand("Dairy Queen", "Ice Cream")
 
-print(olive_Garden.cuisine_type)
-print(olive_Garden.restaurant_name)
-print(olive_Garden.number_served)
+#print(olive_Garden.cuisine_type)
+#print(olive_Garden.restaurant_name)
+#print(olive_Garden.number_served)
 
-olive_Garden.describe_restaurant()
+#live_Garden.describe_restaurant()
 
-olive_Garden.open_restaurant()
+#olive_Garden.open_restaurant()
 
-olive_Garden.set_number_served(20)
-olive_Garden.set_number_served(3)
+#olive_Garden.set_number_served(20)
+#olive_Garden.set_number_served(3)
 
-olive_Garden.increment_number_served(300)
+#olive_Garden.increment_number_served(300)
 
-print(olive_Garden.number_served)
+#print(olive_Garden.number_served)
 
-print(dairy_Queen.flavors())
+#print(dairy_Queen.flavors())
 
 """Not sure why the None appears"""
